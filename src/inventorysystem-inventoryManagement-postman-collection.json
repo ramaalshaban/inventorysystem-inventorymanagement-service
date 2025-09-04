@@ -1,0 +1,455 @@
+{
+  "info": {
+    "name": "inventorysystem-inventorymanagement-service API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "getBook",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//books/:bookId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "books",
+            ":bookId"
+          ],
+          "query": [
+            {
+              "key": "isbn",
+              "value": "String"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createBook",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"String\",\n  \"author\": \"String\",\n  \"isbn\": \"String\",\n  \"publisher\": \"String\",\n  \"publicationYear\": \"Integer\",\n  \"categories\": \"String\",\n  \"notes\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//books",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateBook",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"String\",\n  \"author\": \"String\",\n  \"isbn\": \"String\",\n  \"publisher\": \"String\",\n  \"publicationYear\": \"Integer\",\n  \"categories\": \"String\",\n  \"notes\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//books/:bookId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "books",
+            ":bookId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteBook",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//books/:bookId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "books",
+            ":bookId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listBooks",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//books",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "books"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getInventory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//inventories/:inventoryId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "inventories",
+            ":inventoryId"
+          ],
+          "query": [
+            {
+              "key": "shopId",
+              "value": "ID"
+            },
+            {
+              "key": "bookId",
+              "value": "ID"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createInventory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"shopId\": \"ID\",\n  \"bookId\": \"ID\",\n  \"quantity\": \"Integer\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//inventories",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "inventories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "updateInventory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"quantity\": \"Integer\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//inventories/:inventoryId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "inventories",
+            ":inventoryId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteInventory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//inventories/:inventoryId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "inventories",
+            ":inventoryId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listInventory",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//inventory",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "inventory"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getAdjustmentLog",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//adjustmentlog/:inventoryAdjustmentLogId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "adjustmentlog",
+            ":inventoryAdjustmentLogId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "createAdjustmentLog",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"inventoryId\": \"ID\",\n  \"shopId\": \"ID\",\n  \"bookId\": \"ID\",\n  \"quantityBefore\": \"Integer\",\n  \"quantityAfter\": \"Integer\",\n  \"changeAmount\": \"Integer\",\n  \"reason\": \"String\",\n  \"actionType\": \"String\",\n  \"note\": \"Text\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{serviceUrl}}//adjustmentlog",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "adjustmentlog"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "deleteAdjustmentLog",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//adjustmentlog/:inventoryAdjustmentLogId",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "adjustmentlog",
+            ":inventoryAdjustmentLogId"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listAdjustmentLogs",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "ExampleValue",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{serviceUrl}}//adjustmentlogs",
+          "host": [
+            "{{serviceUrl}}"
+          ],
+          "path": [
+            "adjustmentlogs"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
